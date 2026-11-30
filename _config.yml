@@ -6,4 +6,5 @@ kramdown:
 exclude:
   - README.md
   - check-site.sh
+  - CLAUDE.md
 layouts_dir: shared/_layouts
