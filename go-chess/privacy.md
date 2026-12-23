@@ -8,7 +8,7 @@ permalink: /go-chess/privacy/
 
 # Privacy Policy for Go Chess
 
-**Effective date:** December 22, 2026
+**Effective date:** December 23, 2026
 
 This policy explains what information Go Chess (the "app") collects when you play, how it is used, and the choices you have. The app is made by Double Hound, the name under which David J. Heberle makes games. Double Hound runs the app and its game server ("we", "us"). If you have any questions, email us at dev@doublehound.com.
 
@@ -60,7 +60,6 @@ We don't use your information for advertising or profiling, and we don't sell it
 
 - **Other players.** Your display name, whether you're connected, and the moves and result of any game you play are visible to your opponent and to anyone watching that game.
 - **Our hosting provider.** The game server and database run on [Fly.io](https://fly.io), which stores and processes data on our behalf in the United States. They may not use it for their own purposes.
-- **Our backup service.** Each night, a job run on [GitHub](https://github.com) copies the database over an encrypted connection, encrypts the copy with a key only we hold, and stores it with GitHub in the United States. GitHub processes this data on our behalf, and can't read the stored backups.
 - **When the law requires it.** We may disclose information if required by law, or to protect the safety of players or the service.
 
 We don't share your information with anyone else.
@@ -70,7 +69,7 @@ We don't share your information with anyone else.
 - **Games** are deleted as soon as they end. A game nobody joins is cancelled after 30 minutes, and an untimed game is abandoned after 7 days with no move.
 - **Your temporary player ID, token and display name** are deleted from the server when you no longer sit in any game. If a game ended while you were away, the server remembers how it ended, in memory only, for up to 7 days, so it can tell you when you come back.
 - **Server logs** are kept for up to 30 days. They can include your temporary player ID, but not your IP address.
-- **Backups** of the database are kept for up to 30 days, then deleted. A game in progress when a backup is taken stays in that backup until it's deleted.
+- **Backups.** We don't make our own backups of the database. Fly.io keeps a daily snapshot of the database's disk for up to 5 days, in case the disk fails, then deletes it. A game in progress when a snapshot is taken stays in that snapshot until it's deleted.
 
 ## Deleting your account
 
