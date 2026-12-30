@@ -1,16 +1,17 @@
 ---
 layout: policy
-title: Go Chess Privacy Policy
-description: Privacy policy for Go Chess by Double Hound.
-game: Go Chess
+title: Double Hound Chess Privacy Policy
+description: Privacy policy for Double Hound Chess.
+game: Double Hound Chess
 permalink: /go-chess/privacy/
 ---
 
-# Privacy Policy for Go Chess
+# Privacy Policy for Double Hound Chess
+{: #privacy-policy-for-go-chess}
 
 **Effective date:** December 23, 2026
 
-This policy explains what information Go Chess (the "app") collects when you play, how it is used, and the choices you have. The app is made by Double Hound, the name under which David J. Heberle makes games. Double Hound runs the app and its game server ("we", "us"). If you have any questions, email us at dev@doublehound.com.
+This policy explains what information Double Hound Chess (the "app") collects when you play, how it is used, and the choices you have. The app is made by Double Hound, the name under which David J. Heberle makes games. Double Hound runs the app and its game server ("we", "us"). If you have any questions, email us at dev@doublehound.com.
 
 ## The short version
 
