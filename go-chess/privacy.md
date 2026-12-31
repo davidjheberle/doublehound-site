@@ -2,7 +2,7 @@
 layout: policy
 title: Double Hound Chess Privacy Policy
 description: What Double Hound Chess collects, how long it's kept, and how to have it deleted.
-game: Double Hound Chess
+game: Chess
 permalink: /go-chess/privacy/
 ---
 
